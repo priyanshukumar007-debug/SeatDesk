@@ -1,0 +1,435 @@
+/* =================================
+   SEATDESK - MODERN WEBSITE DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(135deg, #101d38, #203b69);
+    color: white;
+    padding: 18px 6%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffb52e;
+}
+
+/* LOGOUT BUTTON */
+
+.nav-logout {
+    padding: 9px 16px;
+    background: #ef4444;
+    color: white;
+    border-radius: 7px;
+}
+
+.nav-logout:hover {
+    background: #dc2626;
+}
+
+.nav-logout[hidden] {
+    display: none;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(135deg, #14213d, #294d80);
+    color: white;
+    padding: 65px 25px;
+    text-align: center;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(20,33,61,0.18);
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #dbeafe;
+}
+
+/* SECTIONS */
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #e8edf4;
+}
+
+.section h2 {
+    margin-bottom: 22px;
+    color: #14213d;
+    font-size: 24px;
+}
+
+/* FORMS */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+label {
+    font-weight: bold;
+    color: #334155;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #f8fafc;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #fca311;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(252,163,17,0.15);
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(135deg, #fca311, #ffb52e);
+    color: #14213d;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e89500;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(252,163,17,0.25);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MESSAGE - UPDATED */
+
+.message {
+    display: block;
+    min-height: 0;
+    margin: 15px 0 18px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    background: #e8f5e9;
+    color: #15803d;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.message:empty {
+    display: none;
+}
+
+/* =================================
+   USER DASHBOARD
+================================= */
+
+.dashboard-profile {
+    background: linear-gradient(135deg, #14213d, #294d80);
+    color: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 18px rgba(20,33,61,0.12);
+}
+
+.dashboard-profile h3 {
+    color: #ffb52e;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.dashboard-profile p {
+    margin: 9px 0;
+    font-size: 15px;
+    color: #e2e8f0;
+}
+
+.dashboard-profile strong {
+    color: white;
+}
+
+/* DASHBOARD STATISTICS */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: #f8fafc;
+    padding: 25px 18px;
+    text-align: center;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    border-bottom: 4px solid #fca311;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 20px rgba(0,0,0,0.08);
+}
+
+.dashboard-card h3 {
+    color: #475569;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #14213d;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* TRIP LIST */
+
+.trip-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+/* TRIP CARD */
+
+.trip-card {
+    border: 1px solid #e2e8f0;
+    padding: 22px;
+    border-radius: 14px;
+    background: white;
+    transition: 0.3s;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+}
+
+.trip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+    border-color: #fca311;
+}
+
+.trip-card h3 {
+    color: #14213d;
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.trip-card p {
+    margin: 9px 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.trip-card p strong {
+    color: #14213d;
+}
+
+.trip-card button {
+    margin-top: 15px;
+    width: 100%;
+}
+
+/* BOOKING CARD */
+
+.booking-card {
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background: #f8fafc;
+    transition: 0.3s;
+}
+
+.booking-card:hover {
+    border-color: #fca311;
+    background: white;
+}
+
+.booking-card p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .section {
+        padding: 22px;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 25px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 17px;
+    }
+
+    .section h2 {
+        font-size: 21px;
+    }
+
+    .trip-list {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-card p {
+        font-size: 32px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .nav-logout {
+        width: auto;
+    }
+}
